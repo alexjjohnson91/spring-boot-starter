@@ -27,7 +27,7 @@ jobs:
     steps:
       # Checkout the code
       - name: Checkout code
-        uses: actions/checkout@v2
+        uses: actions/checkout@v7
 
       # Set up Java (adjust the Java version if needed)
       - name: Set up JDK 21
